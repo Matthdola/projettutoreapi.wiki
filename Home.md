@@ -1,6 +1,6 @@
 L'API REST permet de demander des données sur le serveur MBA(Medial Base Appointement) a propos des utilisateurs, patients, médecins, centres, spécialités de médecins, assureurs.
 
-L'API est strictement basé sur le principle REST. Tout language de programmation peut être utilisé pour interagir avec l'API. It sera facile de tester les application, par exemple en utilisant le navigateur pour accéder directement aux URLs, en utilisant des arguments en ligne de commandes comme cURL or une extension du navigateur comme POSTMAN
+L'API est strictement basé sur le principle REST. Tout language de programmation peut être utilisé pour interagir avec l'API. Il sera facile de tester les applications, par exemple en utilisant le navigateur pour accéder directement aux URLs, en utilisant des arguments en ligne de commandes comme cURL or une extension du navigateur comme POSTMAN
 
 # A propos de HTTP (HyperText Transfer Protocol) and REST (REpresentational State Transfer) #
 Les articles de wikipedia sont très interessants pour [HTTP]
