@@ -46,7 +46,7 @@ Content-Type: application/json
     "demande": {
         "id": "547c40a7c830c67ac4f49de8",
         "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
-        "date_demande": "2017-01-20"
+        "date_demande": "2017-01-20",
         "etat": "en_cours",
         "created_at": "2017-01-20T10:19:19.560Z",
         "updated_at": null,
@@ -76,7 +76,7 @@ Host: ec2-52-34-90-127.us-west-2.compute.amazonaws.com
 X-Auth-Token: 16b353d1207682b0bd4a4e156d5eee64649f5a7e8169fa4ec4c7ff972c29fa6efd26b1637804459ed4674d364a7a4dec2e43746f2322ab391e0d2ce5feb2894392ea50be28349ad70b723cbe98fd8eee47758d167ad8e21e846a34d92634cd90177d434e58cafe1ac1ec9662f9a6ecc33e89c3c926b2bccee0ac23
 Content-Type: application/json
 
-{ "image_file_url": "http://ec2-54-148-206-6.us-west-2.compute.amazonaws.com/files/trafficlights.png" }
+{ "etat": "programmer" }
 ```
 
 ### Réponse ###
@@ -87,8 +87,8 @@ Content-Type: application/json
      "demande": {
         "id": "547c40a7c830c67ac4f49de8",
         "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
-        "date_demande": "2017-01-20"
-        "etat": "en_cours",
+        "date_demande": "2017-01-20",
+        "etat": "programmer",
         "created_at": "2017-01-20T10:19:19.560Z",
         "updated_at": null,
         "deleted_at": null,
@@ -144,7 +144,7 @@ X-Auth-Token: 2a916aefe13a6614ce554ed8eeb63165c5cf54295c9d4f28dc14daed27991b9ef6
            {
              "id": "547c40a7c830c67ac4f49de8",
              "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
-             "date_demande": "2017-01-20"
+             "date_demande": "2017-01-20",
              "etat": "en_cours",
              "created_at": "2017-01-20T10:19:19.560Z",
              "updated_at": null,
@@ -156,7 +156,7 @@ X-Auth-Token: 2a916aefe13a6614ce554ed8eeb63165c5cf54295c9d4f28dc14daed27991b9ef6
             {
              "id": "547c40a7c830c67ac4f49de8",
              "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
-             "date_demande": "2017-01-20"
+             "date_demande": "2017-01-20",
              "etat": "en_cours",
              "created_at": "2017-01-20T10:19:19.560Z",
              "updated_at": null,
@@ -168,7 +168,7 @@ X-Auth-Token: 2a916aefe13a6614ce554ed8eeb63165c5cf54295c9d4f28dc14daed27991b9ef6
             {
              "id": "547c40a7c830c67ac4f49de8",
              "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
-             "date_demande": "2017-01-20"
+             "date_demande": "2017-01-20",
              "etat": "en_cours",
              "created_at": "2017-01-20T10:19:19.560Z",
              "updated_at": null,
@@ -180,7 +180,7 @@ X-Auth-Token: 2a916aefe13a6614ce554ed8eeb63165c5cf54295c9d4f28dc14daed27991b9ef6
             {
              "id": "547c40a7c830c67ac4f49de8",
              "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
-             "date_demande": "2017-01-20"
+             "date_demande": "2017-01-20",
              "etat": "en_cours",
              "created_at": "2017-01-20T10:19:19.560Z",
              "updated_at": null,
@@ -219,7 +219,7 @@ X-Auth-Token: 16b353d1207682b0bd4a4e156d5eee64649f5a7e8169fa4ec4c7ff972c29fa6efd
     "demande": {
        "id": "547c40a7c830c67ac4f49de8",
        "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
-       "date_demande": "2017-01-20"
+       "date_demande": "2017-01-20",
        "etat": "en_cours",
        "created_at": "2017-01-20T10:19:19.560Z",
        "updated_at": null,
@@ -256,7 +256,7 @@ X-Auth-Token: 16b353d1207682b0bd4a4e156d5eee64649f5a7e8169fa4ec4c7ff972c29fa6efd
     "demande": {
        "id": "547c40a7c830c67ac4f49de8",
        "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
-       "date_demande": "2017-01-20"
+       "date_demande": "2017-01-20",
        "etat": "en_cours",
        "created_at": "2017-01-20T10:19:19.560Z",
        "updated_at": null,
