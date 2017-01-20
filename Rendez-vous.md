@@ -39,7 +39,7 @@ Content-Type: application/json
     "id_demande": "d434e58cafe1ac1ec9662f9a6ecc", 
     "id_medecin": "d434e58cafe1ac1ec9662f9a6ecc",
     "date_rendez-vous": "2017-01-20",
-    “heure_debut": "09:20"
+    "heure_debut": "09:20"
 }
 ```
 
@@ -52,7 +52,7 @@ Content-Type: application/json
         "id_demande": "d434e58cafe1ac1ec9662f9a6ecc", 
         "id_medecin": "d434e58cafe1ac1ec9662f9a6ecc",
         "date_rendez-vous": "2017-01-20",
-        “heure_debut": “09:20”,
+        "heure_debut": "09:20",
         "motifs": "", 
         "created_at": "2017-01-20T10:19:19.560Z",
         "updated_at": null,
@@ -95,8 +95,8 @@ Content-Type: application/json
         "id_demande": "d434e58cafe1ac1ec9662f9a6ecc", 
         "id_medecin": "d434e58cafe1ac1ec9662f9a6ecc",
         "date_rendez-vous": "2017-01-20",
-        “heure_debut": “09:20”,
-        "motifs": “Maux de ventre chronique", 
+        "heure_debut": "09:20",
+        "motifs": "Maux de ventre chronique", 
         "created_at": "2017-01-20T10:19:19.560Z",
         "updated_at": null,
         "deleted_at": null,
@@ -234,15 +234,17 @@ X-Auth-Token: 16b353d1207682b0bd4a4e156d5eee64649f5a7e8169fa4ec4c7ff972c29fa6efd
     "uri": "/v1/rendez-vouss/547c40a7c830c67ac4f49de8",
     "rendez-vous": {
              "id": "547c40a7c830c67ac4f49de8",
-             "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
-             "date_rendez-vous": "2017-01-20"
-             "etat":"en_cours"
+             "id_demande": "d434e58cafe1ac1ec9662f9a6ecc", 
+             "id_medecin": "d434e58cafe1ac1ec9662f9a6ecc",
+             "date_rendez-vous": "2017-01-20",
+             "heure_debut": "09:20",
+             "motifs": "", 
              "created_at": "2017-01-20T10:19:19.560Z",
              "updated_at": null,
              "deleted_at": null,
              "created_by": "547c28aec830c67ac4f49de2",
              "updated_by": null,
-        	  "deleted_by": null
+             "deleted_by": null
      }
 }
 ```
