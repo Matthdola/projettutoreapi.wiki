@@ -47,7 +47,7 @@ Content-Type: application/json
         "id": "547c40a7c830c67ac4f49de8",
         "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
         "date_demande": "2017-01-20"
-        "etat":"en_cours"
+        "etat": "en_cours",
         "created_at": "2017-01-20T10:19:19.560Z",
         "updated_at": null,
         "deleted_at": null,
@@ -88,7 +88,7 @@ Content-Type: application/json
         "id": "547c40a7c830c67ac4f49de8",
         "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
         "date_demande": "2017-01-20"
-        "etat":"en_cours"
+        "etat": "en_cours",
         "created_at": "2017-01-20T10:19:19.560Z",
         "updated_at": null,
         "deleted_at": null,
@@ -145,7 +145,7 @@ X-Auth-Token: 2a916aefe13a6614ce554ed8eeb63165c5cf54295c9d4f28dc14daed27991b9ef6
              "id": "547c40a7c830c67ac4f49de8",
              "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
              "date_demande": "2017-01-20"
-             "etat":"en_cours"
+             "etat": "en_cours",
              "created_at": "2017-01-20T10:19:19.560Z",
              "updated_at": null,
              "deleted_at": null,
@@ -157,7 +157,7 @@ X-Auth-Token: 2a916aefe13a6614ce554ed8eeb63165c5cf54295c9d4f28dc14daed27991b9ef6
              "id": "547c40a7c830c67ac4f49de8",
              "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
              "date_demande": "2017-01-20"
-             "etat":"en_cours"
+             "etat": "en_cours",
              "created_at": "2017-01-20T10:19:19.560Z",
              "updated_at": null,
              "deleted_at": null,
@@ -169,19 +169,19 @@ X-Auth-Token: 2a916aefe13a6614ce554ed8eeb63165c5cf54295c9d4f28dc14daed27991b9ef6
              "id": "547c40a7c830c67ac4f49de8",
              "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
              "date_demande": "2017-01-20"
-             "etat":"en_cours"
+             "etat": "en_cours",
              "created_at": "2017-01-20T10:19:19.560Z",
              "updated_at": null,
              "deleted_at": null,
              "created_by": "547c28aec830c67ac4f49de2",
              "updated_by": null,
-        	  "deleted_by": null
+             "deleted_by": null
             },
             {
              "id": "547c40a7c830c67ac4f49de8",
              "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
              "date_demande": "2017-01-20"
-             "etat":"en_cours"
+             "etat": "en_cours",
              "created_at": "2017-01-20T10:19:19.560Z",
              "updated_at": null,
              "deleted_at": null,
@@ -220,7 +220,7 @@ X-Auth-Token: 16b353d1207682b0bd4a4e156d5eee64649f5a7e8169fa4ec4c7ff972c29fa6efd
        "id": "547c40a7c830c67ac4f49de8",
        "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
        "date_demande": "2017-01-20"
-       "etat":"en_cours"
+       "etat": "en_cours",
        "created_at": "2017-01-20T10:19:19.560Z",
        "updated_at": null,
        "deleted_at": null,
@@ -257,7 +257,7 @@ X-Auth-Token: 16b353d1207682b0bd4a4e156d5eee64649f5a7e8169fa4ec4c7ff972c29fa6efd
        "id": "547c40a7c830c67ac4f49de8",
        "id_patient": "d434e58cafe1ac1ec9662f9a6ecc", 
        "date_demande": "2017-01-20"
-       "etat":"en_cours"
+       "etat": "en_cours",
        "created_at": "2017-01-20T10:19:19.560Z",
        "updated_at": null,
        "deleted_at": null,
