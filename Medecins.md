@@ -6,15 +6,15 @@ Le Medecin représente un praticien medicical qui peut utiliser notre API pour c
 |     Name             |  Type           |     Description                       |
 |----------------------|-----------------|---------------------------------------|
 | **id**               | chaine de caractère |  une chaine de 24 caractères qui identifie de façon unique ce patient |
-| **nom**             | chaine de caractère | Le nom de ce patient  |
-| **prenom**      | chaine de caractère | Le prénom de ce patient |
-| **image_file_url**   | chaine de caractère | (*optionnel*) L'URL de l'image du patient|
-| **email**     |  chaine de caractère | L'email du patient |
-| **telephone**     |  chaine de caractère | Le téléphone du patient |
-| **profession**     | chaine de caractère | La profession du patient |
-| **created_at**       |  chaine de caractère  | La date de la création de ce patient au format [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601). |
-| **updated_at**       |  chaine de caractère   |La date de la dernière modification de ce patient. |
-| **deleted_at**       |  chaine de caractère  | La date de la suppression de ce patient. |
+| **nom**             | chaine de caractère | Le nom de ce médecin  |
+| **prenom**      | chaine de caractère | Le prénom de ce médecin |
+| **image_file_url**   | chaine de caractère | (*optionnel*) L'URL de l'image du médecin|
+| **email**     |  chaine de caractère | L'email du médecin |
+| **telephone**     |  chaine de caractère | Le téléphone du médecin |
+| **profession**     | chaine de caractère | La profession du médecin |
+| **created_at**       |  chaine de caractère  | La date de la création de ce médecin au format [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601). |
+| **updated_at**       |  chaine de caractère   |La date de la dernière modification de ce médecin. |
+| **deleted_at**       |  chaine de caractère  | La date de la suppression de ce médecin. |
 
 # Création d'un médecin #
 
