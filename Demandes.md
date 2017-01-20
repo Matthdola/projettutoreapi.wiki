@@ -1,5 +1,5 @@
 # Résumé #
-Le Demande représente une demande de rendez-vous émis par un patient qui sera ensuite confirmer par une requête de rendez.
+La Demande représente une demande de rendez-vous émis par un patient qui sera ensuite confirmer par une requête de rendez.
 # Propriétés de la Demande #
 
 
