@@ -21,7 +21,7 @@ S'il y avait une erreur en exécutant la requête, la réponse contiendra (en pl
 * **code** le code de l'erreur (see [Error codes](error-codes) pour la liste des codes d'erreurs et leur explication).
 * **message** une description de ce qui s'est passé sur le serveur.
 
-# La documentation de l'API BMA
+# La documentation de l'API MBA
 
 * [Authentication](Authentication)
 * [Users](Users)
