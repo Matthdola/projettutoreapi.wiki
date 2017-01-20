@@ -1,7 +1,6 @@
 # Introduction #
 Toutes les requêtes de l'API, à l'exception du Login de l'utilisateur doit fournir dans l'entête un code d'authentification.
 
-The API calls are divided in two groups: (1) Public API calls and (2) Private API calls.
 Les requêtes de l'API seront utilisées par les programmeurs pour accéder principalement les Patients, les Médecins, les Assureurs, les Actes médicales et leur prix, les demandes de rendez-vous, les rendez-vous, les centres, les spécialités avec des identifiants bien spécifiques.
 
 # Utilisateur Authentication #
