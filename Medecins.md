@@ -1,11 +1,11 @@
 # Résumé #
-Le Medecin représente un praticien medicical qui peut utiliser notre API pour consulter les centres de santé, les spécialités, voir les rendez-vous demandés par les patients, etc.
+Le Medecin représente un praticien medicical qui peut utiliser notre API pour consulter les centres de santé, les spécialités, voir les rendez-vous demandés par les medecins, etc.
 # Propriétés du Medecin #
 
 
 |     Name             |  Type           |     Description                       |
 |----------------------|-----------------|---------------------------------------|
-| **id**               | chaine de caractère |  une chaine de 24 caractères qui identifie de façon unique ce patient |
+| **id**               | chaine de caractère |  une chaine de 24 caractères qui identifie de façon unique ce medecin |
 | **nom**             | chaine de caractère | Le nom de ce médecin  |
 | **prenom**      | chaine de caractère | Le prénom de ce médecin |
 | **image_file_url**   | chaine de caractère | (*optionnel*) L'URL de l'image du médecin|
@@ -73,7 +73,7 @@ Modifier les informations d'un médecin spécifique.
 
 | METHODE   |     URI                    |  Paramètres URI                           |  Corps de la Requête                         | Réponse
 |----------|----------------------------|-------------------------------------------|---------------------------------------|-------------------
-| PUT      |   ```/v1/medecins/:id```   |   *:id* l'id du patient à modifier.  |  Les propriétés à modifier.            | Une représentation du médecin à modifier.
+| PUT      |   ```/v1/medecins/:id```   |   *:id* l'id du medecin à modifier.  |  Les propriétés à modifier.            | Une représentation du médecin à modifier.
 
 ## Exemple ##
 
@@ -218,7 +218,7 @@ X-Auth-Token: 2a916aefe13a6614ce554ed8eeb63165c5cf54295c9d4f28dc14daed27991b9ef6
 
 | METHODE   |                    URI       |  Paramètres  de URI                           |  Corps de la Requête                         | Réponse
 |----------|------------------------------|-------------------------------------------|---------------------------------------|-------------------
-|    GET   |   ```/v1/medecins/:id```     |   *id* l'id du patient a récupérer. |  Vide.                               | Une représentation du médecin demandé.
+|    GET   |   ```/v1/medecins/:id```     |   *id* l'id du medecin a récupérer. |  Vide.                               | Une représentation du médecin demandé.
 
 ## Exemple ##
 
@@ -257,13 +257,13 @@ X-Auth-Token: 16b353d1207682b0bd4a4e156d5eee64649f5a7e8169fa4ec4c7ff972c29fa6efd
 
 | METHOD   |     URI                    |  Paramètres de l'URI                           |  Corps de la Requête                         | Réponse
 |----------|----------------------------|-------------------------------------------|---------------------------------------|-------------------
-| DELETE   |   ```/v1/medecins/:id```   |   *:id* l'id du patient a supprimer.  |  Vide.                               | Une représentation du médecin supprimé.
+| DELETE   |   ```/v1/medecins/:id```   |   *:id* l'id du medecin a supprimer.  |  Vide.                               | Une représentation du médecin supprimé.
 
 ## Exemple ##
 
 ### Requête ###
 ```http
-DELETE /v1/patients/547c40a7c830c67ac4f49de8 HTTP/1.1
+DELETE /v1/medecins/547c40a7c830c67ac4f49de8 HTTP/1.1
 Host: ec2-52-34-90-127.us-west-2.compute.amazonaws.com
 X-Auth-Token: 16b353d1207682b0bd4a4e156d5eee64649f5a7e8169fa4ec4c7ff972c29fa6efd26b1637804459ed4674d364a7a4dec2e43746f2322ab391e0d2ce5feb2894392ea50be28349ad70b723cbe98fd8eee47758d167ad8e21e846a34d92634cd90177d434e58cafe1ac1ec9662f9a6ecc33e89c3c926b2bccee0ac23
 ```
