@@ -3,9 +3,9 @@ Il est possible d'uploader et télécharger des fichiers du serveur MBA
 # Upload
 Pour uploader un fichier, d'abord le fichier doit être encoder en base 64. La chaine de caractère obtenu sera passé dans le corps de la réponse
 ## Request
-| METHOD   |     URI                |  URI Parameters     
+| METHODE   |     URI                |  Paramètre de l'URI     
 |----------|------------------------|---------------------
-| POST     |   ```/v1/files```      | None.               
+| POST     |   ```/v1/files```      | Rien.               
 
 ### Corps de la Requête
 ```http
