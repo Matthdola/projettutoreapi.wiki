@@ -3,7 +3,7 @@ Toutes les requêtes de l'API, à l'exception du Login de l'utilisateur doit fou
 
 Les requêtes de l'API seront utilisées par les programmeurs pour accéder principalement les Patients, les Médecins, les Assureurs, les Actes médicales et leur prix, les demandes de rendez-vous, les rendez-vous, les centres, les spécialités avec des identifiants bien spécifiques.
 
-# Utilisateur Authentication #
+# Authentication d'un utilisateur #
 
 Après la connexion, toutes les requêtes faites par l'utilisateur doivent inclure son token d'authentification dans l'entête de la requête ```X-Auth-Token```.
 
