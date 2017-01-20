@@ -22,3 +22,16 @@ S'il y avait une erreur en exécutant la requête, la réponse contiendra (en pl
 * **message** une description de ce qui s'est passé sur le serveur.
 
 # La documentation de l'API BMA
+
+* [Authentication](Authentication)
+* [Users](Users)
+* [Patients](Patients)
+* [Medecins](Medecins)
+* [Assureurs](Assureur)
+* [Demandes](Demandes) 
+* [Rendez-vous](Rendez-vous)
+* [Spécialités](Spécialités)
+* [Centres](Centres)
+* [Assurance](Assurances)
+* [Actes medicales](Actes medicales)
+* [Error Codes](Error Codes)
