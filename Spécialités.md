@@ -32,7 +32,7 @@ X-Auth-Token: 16b353d1207682b0bd4a4e156d5eee64649f5a7e8169fa4ec4c7ff972c29fa6efd
 Content-Type: application/json
 
 { 
-    "nom": “Obstrétrique", 
+    "nom": "Obstrétrique", 
     "domaine": "Gynécologie"
 }
 ```
@@ -43,8 +43,8 @@ Content-Type: application/json
     "status": 201,
     "uri": "/v1/specialites",
     "specialite": {
-          "id": “547c40a7c830c67ac4f49de8",
-           "nom": “Obstrétrique", 
+          "id": "547c40a7c830c67ac4f49de8",
+           "nom": "Obstrétrique", 
            "domaine": "Gynécologie",
            "created_at": "2017-01-20T10:19:19.560Z",
            "updated_at": null,
@@ -83,8 +83,8 @@ Content-Type: application/json
     "status": 200,
     "uri": "/v1/specialites/547c40a7c830c67ac4f49de8",
     "specialite": {
-          "id": “547c40a7c830c67ac4f49de8",
-           "nom": “Obstrétrique", 
+          "id": "547c40a7c830c67ac4f49de8",
+           "nom": "Obstrétrique", 
            "domaine": "Gynécologie",
            "created_at": "2017-01-20T10:19:19.560Z",
            "updated_at": null,
@@ -139,8 +139,8 @@ X-Auth-Token: 2a916aefe13a6614ce554ed8eeb63165c5cf54295c9d4f28dc14daed27991b9ef6
         },
         "instances": [
             {
-               "id": “547c40a7c830c67ac4f49de8",
-               "nom": “Obstrétrique", 
+               "id": "547c40a7c830c67ac4f49de8",
+               "nom": "Obstrétrique", 
                "domaine": "Gynécologie",
                "created_at": "2017-01-20T10:19:19.560Z",
                "updated_at": null,
@@ -150,8 +150,8 @@ X-Auth-Token: 2a916aefe13a6614ce554ed8eeb63165c5cf54295c9d4f28dc14daed27991b9ef6
                "deleted_by": null
             },
             {
-               "id": “547c40a7c830c67ac4f49de8",
-               "nom": “Obstrétrique", 
+               "id": "547c40a7c830c67ac4f49de8",
+               "nom": "Obstrétrique", 
                "domaine": "Gynécologie",
                "created_at": "2017-01-20T10:19:19.560Z",
                "updated_at": null,
@@ -161,8 +161,8 @@ X-Auth-Token: 2a916aefe13a6614ce554ed8eeb63165c5cf54295c9d4f28dc14daed27991b9ef6
                "deleted_by": null
             },
             {
-               "id": “547c40a7c830c67ac4f49de8",
-               "nom": “Obstrétrique", 
+               "id": "547c40a7c830c67ac4f49de8",
+               "nom": "Obstrétrique", 
                "domaine": "Gynécologie",
                "created_at": "2017-01-20T10:19:19.560Z",
                "updated_at": null,
@@ -172,8 +172,8 @@ X-Auth-Token: 2a916aefe13a6614ce554ed8eeb63165c5cf54295c9d4f28dc14daed27991b9ef6
                "deleted_by": null
             },
             {
-               "id": “547c40a7c830c67ac4f49de8",
-               "nom": “Obstrétrique", 
+               "id": "547c40a7c830c67ac4f49de8",
+               "nom": "Obstrétrique", 
                "domaine": "Gynécologie",
                "created_at": "2017-01-20T10:19:19.560Z",
                "updated_at": null,
@@ -210,8 +210,8 @@ X-Auth-Token: 16b353d1207682b0bd4a4e156d5eee64649f5a7e8169fa4ec4c7ff972c29fa6efd
     "status": 200,
     "uri": "/v1/specialites/547c40a7c830c67ac4f49de8",
     "specialite": {
-               "id": “547c40a7c830c67ac4f49de8",
-               "nom": “Obstrétrique", 
+               "id": "547c40a7c830c67ac4f49de8",
+               "nom": "Obstrétrique", 
                "domaine": "Gynécologie",
                "created_at": "2017-01-20T10:19:19.560Z",
                "updated_at": null,
@@ -246,8 +246,8 @@ X-Auth-Token: 16b353d1207682b0bd4a4e156d5eee64649f5a7e8169fa4ec4c7ff972c29fa6efd
     "status": 200,
     "uri": "/v1/specialites/547c40a7c830c67ac4f49de8",
     "specialite": {
-               "id": “547c40a7c830c67ac4f49de8",
-               "nom": “Obstrétrique", 
+               "id": "547c40a7c830c67ac4f49de8",
+               "nom": "Obstrétrique", 
                "domaine": "Gynécologie",
                "created_at": "2017-01-20T10:19:19.560Z",
                "updated_at": null,
